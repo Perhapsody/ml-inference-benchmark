@@ -5,9 +5,6 @@ A small, reproducible laboratory for answering one deployment question:
 > Which batch-size and concurrency configuration meets the latency and correctness gates
 > with the best measured efficiency?
 
-This project comes from the practical exercise in the **27 November 2026 MLOps weekly
-digest**: benchmark one Python inference endpoint with three batch sizes and three
-concurrency levels while recording throughput, p95 latency, errors, and peak memory.
 
 The included endpoint uses a deterministic toy risk model. That keeps the harness runnable
 before a real model is available and makes output-parity failures observable.
